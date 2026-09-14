@@ -14,7 +14,7 @@
     <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/python.svg" alt="Python" style="vertical-align:top; margin:4px">
   </a>
   
-##### I enjoy robust and scalable Distributed systems problems 
+##### I enjoy robust and scalable Distributed systems topics & problems 
 
 ---
 
