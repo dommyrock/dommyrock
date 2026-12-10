@@ -20,9 +20,11 @@
 
 ##### MIT: Applied DataScience and ML - Project - Malaria detection -Red Blood cell CNN model) [Verify](https://credentials.professional.mit.edu/02bb6f4e-712f-4c45-b361-6a9e40ce03be#acc.VzTrmuLn)
 
-Founded:
-https://macro-view.com/
-https://vcwithin.com/
+#### Founded:
+- https://macro-view.com/
+- https://vcwithin.com/
 
-Experiments:
-https://dpolzer.pages.dev/galaxy-3d/
+#### Experiments:
+- https://dpolzer.pages.dev/galaxy-3d/
+- https://kill-switch.pages.dev/
+- https://house-sketch.pages.dev/
