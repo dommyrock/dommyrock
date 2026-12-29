@@ -28,3 +28,4 @@
 - https://dpolzer.pages.dev/galaxy-3d/
 - https://kill-switch.pages.dev/
 - https://house-sketch.pages.dev/
+- https://verifiers.pages.dev/
